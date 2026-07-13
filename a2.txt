@@ -1,3 +1,7 @@
 hello i am saiarj
 cse
+<<<<<<< HEAD
 canara enginneting college bantwal
+=======
+canara -high
+>>>>>>> first
