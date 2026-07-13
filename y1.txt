@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 hello y2
 hello x2
+=======
+hello y3
+hello y2
+>>>>>>> f1
